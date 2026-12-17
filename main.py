@@ -63,7 +63,7 @@ def encrypt():
     text_box.insert("1.0", encrypted_message)
 
     title_entry.delete(0, tk.END)
-    text_box.delete("1.0", tk.END)  # Textbox'ı temizler
+    text_box.delete("1.0", tk.END)  
     key_entry.delete(0, tk.END)
 
     messagebox.showinfo(
